@@ -19,7 +19,7 @@ Usage
  - Understanding .licenserrc
 
 Development
-- Building from Source
+- [Building from Source](https://github.com/coder3101/licenser/wiki/Building-from-Source)
 - Adding a new LICENSE
 - Adding a new FILE Extension support
 
