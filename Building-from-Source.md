@@ -1,5 +1,3 @@
-## Building from source
-
 > C++ toolchain with support for `std::filesystem` and `C++17` is required to build licenser from source
 
 Basic requirements regardless of any operating system is as follow:
