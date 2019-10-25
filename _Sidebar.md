@@ -1,4 +1,16 @@
+Installation
+
+- Linux
+  - [Arch linux (AUR)](https://aur.archlinux.org/packages/licenser/)
+  - Flatpack
+  - Snap
+  - Universal AppImage
+- Windows
+  - [Installer file](https://github.com/coder3101/licenser/releases)
+  - choco package
+
 Usage
+
  - Quickstart
  - Supported Files
  - Supported LICENSES
@@ -12,4 +24,5 @@ Development
 - Adding a new FILE Extension support
 
 Contact us
+
  - [Author](mailto:ashar786khan@gmail.com)
