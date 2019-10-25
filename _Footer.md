@@ -1,0 +1,1 @@
+Licenser is licensed under GPL3 License. Hence it comes with absolutely no warranty not even implied.
