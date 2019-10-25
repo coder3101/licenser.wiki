@@ -12,4 +12,4 @@ Development
 - Adding a new FILE Extension support
 
 Contact us
- - [Author](mailto:ashar786khan@gmai.com)
+ - [Author](mailto:ashar786khan@gmail.com)
