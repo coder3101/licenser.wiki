@@ -12,11 +12,12 @@ Installation
 Usage
 
  - Quickstart
- - Supported Files
- - Supported LICENSES
- - Understanding .licenseronly
- - Understanding .licenserignore
- - Understanding .licenserrc
+ - Supported File Extensions
+ - Supported Licenses
+ - Using Custom Header
+ - .licenseronly
+ - .licenserignore
+ - .licenserrc
 
 Development
 - [Building from Source](https://github.com/coder3101/licenser/wiki/Building-from-Source)
