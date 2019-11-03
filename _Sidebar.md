@@ -2,13 +2,11 @@ Installation
 
 - Linux
   - [Arch linux (AUR)](https://aur.archlinux.org/packages/licenser/)
-  - [Universal AppImage](https://github.com/coder3101/licenser/releases)
+
 - Windows
   - [Installer file](https://github.com/coder3101/licenser/releases)
-- macOS
-  - [Homebrew]
-- From Source
-  - `make && sudo make install`
+- macOS/other
+  - `sudo make install`
 
 Usage
 
