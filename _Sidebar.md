@@ -21,5 +21,5 @@ Usage
 Development
 - [Building from Source](https://github.com/coder3101/licenser/wiki/Building-from-Source)
 - [Adding a new LICENSE](https://github.com/coder3101/licenser/wiki/NewLicense)
-- [Adding a new FILE Extension support](https://github.com/coder3101/licenser/wiki/NewFileExt)
+- [Adding a new FILE Extension](https://github.com/coder3101/licenser/wiki/NewFileExt)
 
